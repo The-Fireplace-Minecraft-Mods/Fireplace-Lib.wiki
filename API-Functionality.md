@@ -8,7 +8,7 @@ Here's a short summary of all the functionality Fireplace Lib offers, separated 
 - Library of common text styles
 
 ### Client
-- Config GUI Entrypoint which registers your config GUI where applicable. Currently supports Mod Menu (mods using FL won't have to use Mod Menu's entrypoint), but may also add support for other mods in the future.
+- (Minecraft 1.15+) Config GUI Entrypoint which registers your config GUI where applicable. Currently supports Mod Menu (mods using FL won't have to use Mod Menu's entrypoint), but may also add support for other mods in the future.
 - ConfigScreenBuilder provides helper methods to reduce redundancy when making common Config GUI components, and allows setting up dependency between config options.
 - (Minecraft 1.15+) FileDialogFactory to easily create file dialogs
 
