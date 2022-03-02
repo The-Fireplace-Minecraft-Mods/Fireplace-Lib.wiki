@@ -47,6 +47,9 @@ Here's a short summary of all the functionality Fireplace Lib offers, separated 
 ### Networking
 - Client and Server Packet Receiver helpers for slightly more convenient packet receiver registration
 
+### Player
+- Game Profile Finder allows easily looking up GameProfiles using UUID or Player Name.
+
 ### Teleporter
 - Safe Position utility to help find a good spot to teleport to
 - Teleport wrapper for convenience and ensuring the target chunk is loaded before the teleport functions are called.
