@@ -8,9 +8,9 @@ Here's a short summary of all the functionality Fireplace Lib offers, separated 
 - Library of common text styles
 
 ### Client
-- (Minecraft 1.15+) Config GUI Entrypoint which registers your config GUI where applicable. Currently supports Mod Menu (mods using FL won't have to use Mod Menu's entrypoint), but may also add support for other mods in the future.
+- Config GUI Entrypoint/Event which registers your config GUI where applicable when a compatible Config GUI library is present. Currently supports Cloth Config (Fabric and Forge) and Mod Menu (Fabric). Mods using FL won't have to use Mod Menu's entrypoint. Support for more mods may be added in the future.
 - ConfigScreenBuilder provides helper methods to reduce redundancy when making common Config GUI components, and allows setting up dependency between config options.
-- (Minecraft 1.15+) FileDialogFactory to easily create file dialogs
+- FileDialogFactory to easily create file dialogs
 
 ### Command Utilities
 - Help Command builder for easier custom help commands, with support for sub-commands.
@@ -18,8 +18,9 @@ Here's a short summary of all the functionality Fireplace Lib offers, separated 
 - Requirements Helper provides a few basic types of requirements that are commonly given to commands.
 - Argument Type Factory provides an extra argument type to be used by commands supporting offline players
 
-### Data Generator
-- Data Generator Factory provides methods to build an additive or destructive (normal) data generator. The additive generator won't clear the output directory before generating new data.
+### Environment
+- EnvironmentData allows easily determining some loader-specified information from common module code, such as if it's on a client or dedicated server, or if it's in the dev environment
+- Mod List allows easily reading some basic information about which mods are loaded from common module code.
 
 ### Inventory
 - Inventory Searcher for easier searching with Minecraft's Inventory interface
@@ -45,7 +46,8 @@ Here's a short summary of all the functionality Fireplace Lib offers, separated 
 - Concurrent Execution Manager provides a convenient way to run tasks on different threads and choose if the server should wait for them to finish when shutting down. Using this for nonessessential threads is still useful because it limits the number of threads running at once to prevent stack overflow errors.
 
 ### Networking
-- Client and Server Packet Receiver helpers for slightly more convenient packet receiver registration
+- Packet Specification Registry for a way to register packets from Common Code, supporting both Fabric and Forge
+- Packet Sender to send packets registered using this common method
 
 ### Player
 - Game Profile Finder allows easily looking up GameProfiles using UUID or Player Name.
