@@ -17,10 +17,7 @@ dependencies {
 
 ```
 repositories {
-  maven {
-	name 'Cloth Config'
-	url 'https://maven.shedaniel.me/'
-  }
+  maven { url 'https://maven.shedaniel.me/' }
 }
 dependencies {
     implementation(fg.deobf("dev.the-fireplace:Annotated-DI-Forge:${project.annotateddi_version}"))
