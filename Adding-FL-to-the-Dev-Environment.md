@@ -2,16 +2,6 @@ To use this with your mod, include the following in `build.gradle`:
 ### Fabric:
 
 ```
-repositories {
-  maven {
-		name 'Cloth Config'
-		url 'https://maven.shedaniel.me/'
-	}
-	maven {
-		name 'Mod Menu'
-		url 'https://maven.terraformersmc.com/releases/'
-	}
-}
 dependencies {
   modCompileOnly "dev.the-fireplace:Fireplace-Lib-Fabric:${project.fireplacelib_version}:api"
   modRuntimeOnly "dev.the-fireplace:Fireplace-Lib-Fabric:${project.fireplacelib_version}"
@@ -24,15 +14,23 @@ dependencies {
 ```
 repositories {
   maven {
-		name 'Cloth Config'
-		url 'https://maven.shedaniel.me/'
-	}
+	name 'Cloth Config'
+	url 'https://maven.shedaniel.me/'
+  }
 }
 dependencies {
     implementation(fg.deobf("dev.the-fireplace:Annotated-DI-Forge:${project.annotateddi_version}"))
     compileOnly(fg.deobf("dev.the-fireplace:Fireplace-Lib-Forge:${project.fireplacelib_version}:api"))
     runtimeOnly(fg.deobf("dev.the-fireplace:Fireplace-Lib-Forge:${project.fireplacelib_version}"))
     annotationProcessor "dev.the-fireplace:Annotated-DI-Forge-Processor:${project.annotateddi_version}"
+}
+```
+
+### Common module (for multi project builds):
+
+```
+dependencies {
+    compileOnly "dev.the-fireplace:Fireplace-Lib-Common:${project.fireplacelib_version}"
 }
 ```
 
