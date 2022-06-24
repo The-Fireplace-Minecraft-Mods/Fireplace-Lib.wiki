@@ -2,6 +2,10 @@ To use this with your mod, include the following in `build.gradle`:
 ### Fabric:
 
 ```
+repositories {
+  maven { url 'https://maven.shedaniel.me/' }
+  maven { url 'https://maven.terraformersmc.com/releases/' }
+}
 dependencies {
   modCompileOnly "dev.the-fireplace:Fireplace-Lib-Fabric:${project.fireplacelib_version}:api"
   modRuntimeOnly "dev.the-fireplace:Fireplace-Lib-Fabric:${project.fireplacelib_version}"
