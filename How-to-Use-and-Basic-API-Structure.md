@@ -2,13 +2,14 @@ One of the first questions I usually get when people look at my mods' APIs is "W
 To start off with, the API is structured in a specific way. Within `dev.the_fireplace.lib.api`, there are packages for different areas of the API. Inside each of those, we may have one or more of the following packages:
 * injectables
 * interfaces
-* entrypoints
+* entrypoints (fabric/quilt)
+* events
 * exceptions
 
 Generally, I try to name my classes, functions, and parameters in a way that it's easy to understand without requiring a comment block above each of them, so browsing through the injectables and entrypoints should give a pretty good idea what to expect. If anything is unclear, don't hesitate to reach out and I'll see what I can do to clarify it.
 
 ## Injectables
-Injectables are the heart of the mod. These are interfaces for functionality that you can use to interact with Fireplace Lib. In short, each of these is implemented within the mod, but all you should interact with is the interface - don't worry about what goes on under the hood. They are stable, and may only break with a major version change (As of right now, the next breaking change would be Fireplace Lib 7.0.0 - which I currently have no plans to make).
+Injectables are the heart of the mod. These are interfaces for functionality that you can use to interact with Fireplace Lib. In short, each of these is implemented within the mod, but all you should interact with is the interface - don't worry about what goes on under the hood. They are stable, and may only break with a major version change (As of right now, the next breaking change would be Fireplace Lib 8.0.0 - which I currently have no plans to make).
 If you're just looking for a quick way to use one of these and aren't planning a lot of interactions with my mods, the simple solution is to use `SomeInjectableInterface thisInterface = DIContainer.get().getInstance(SomeInjectableInterface.class);` to get an instance of that interface then use it for your needs. If you're making an add-on for one of my mods or just looking to use Fireplace Lib as the library for one of your mods, I encourage reading the [more in depth explanation](https://github.com/The-Fireplace-Minecraft-Mods/Annotated-DI/wiki/Basic-Usage) of how to use Dependency Injection and Annotated DI.
 Injectables should *not* be implemented outside of the mod whose API they belong to. That is to say, *do not* write `class MyModsClass implements SomeInjectableFromAnotherMod`.
 
