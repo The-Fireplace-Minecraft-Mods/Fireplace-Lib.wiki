@@ -39,6 +39,9 @@ Here's a short summary of all the functionality Fireplace Lib offers, separated 
 - ReloadableManager allows reloading supported data from the files. LazyConfig is reloadable, so mods can easily implement commands to reload config without restarting the server.
 - Hierarchical Config and Namespaced Hierarchical Config, which are designed for easily setting up a config system where a default set of settings can be overridden on a case-by-case basis.
 
+### Lifecycle
+- Easy way to subscribe to loader-agnostic server lifecycle events
+
 ### Math
 - Formula parser for parsing generic formula strings.
 
